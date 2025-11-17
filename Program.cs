@@ -7,6 +7,7 @@ namespace SimpleTeamProject
         static void Main(string[] args)
         {
             Console.WriteLine("Начало проекта!");
+            Console.WriteLine("Разработчик 2: добавил прощание!");
         }
     }
 }
